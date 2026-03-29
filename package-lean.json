@@ -1,0 +1,43 @@
+{
+  "name": "jostavan",
+  "description": "Revenue-Focused AI Website Builder",
+  "private": true,
+  "license": "MIT",
+  "sideEffects": false,
+  "type": "module",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jostavan Team",
+    "email": "team@jostavan.com"
+  },
+  "scripts": {
+    "deploy": "npm run build && wrangler pages deploy",
+    "build": "remix vite:build",
+    "dev": "remix vite:dev",
+    "start": "wrangler pages dev ./build/client",
+    "typecheck": "tsc"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "^1.2.12",
+    "@headlessui/react": "^2.2.0",
+    "@heroicons/react": "^2.2.0",
+    "@remix-run/cloudflare-pages": "^2.15.2",
+    "@remix-run/react": "^2.15.2",
+    "@tanstack/react-virtual": "^3.13.0",
+    "lucide-react": "^0.485.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "^2.15.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "wrangler": "^4.44.0"
+  }
+}
